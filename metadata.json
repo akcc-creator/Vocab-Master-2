@@ -1,0 +1,5 @@
+{
+  "name": "VocabMaster AI",
+  "description": "An AI-powered vocabulary practice app for Hong Kong students. Generate fill-in-the-blank questions from words or photos.",
+  "requestFramePermissions": []
+}
